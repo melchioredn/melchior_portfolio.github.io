@@ -28,7 +28,7 @@
   $contact->smtp = array(
     'host' => 'smtp.gmail.com',
     'username' => 'edounmelchior4@gmail.com',
-    'password' => 'gykk jjzo yvly vofn',
+    'password' => 'eyxa lekp uewr oapg',
     'port' => '587'
   );
   
